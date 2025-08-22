@@ -1,6 +1,6 @@
 ## ML model on Stock market
 
-![Stock market logo](file:///C:/Users/rnbro/OneDrive/Desktop/hand-drawn-flat-design-stock-market-concept_23-2149179727.avif)
+![Stock market logo](ebcb174d345938d30e8ec9b75ed17686.jpg)
 
 ## Creator:
 ###### Jubair Hossain Niloy
